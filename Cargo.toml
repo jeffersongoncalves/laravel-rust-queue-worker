@@ -1,0 +1,19 @@
+[package]
+name = "laravel-rust-queue-worker"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Queue hub for Laravel for Rust: receives jobs from other apps over HTTP (token, HTTPS, allowed root) and runs each one in its app, PHP or Rust, with retries and deduplication"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-queue-worker"
+keywords = ["laravel", "queue", "worker", "hub", "jobs"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+base64 = "0.22"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["process", "time"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "process", "time"] }
