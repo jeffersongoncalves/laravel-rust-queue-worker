@@ -2,6 +2,10 @@
 
 # Laravel Rust Queue Worker
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-queue-worker?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-queue-worker/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-queue-worker/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-queue-worker/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-queue-worker?style=flat-square)](LICENSE.md)
+
 A queue hub for [Laravel for Rust](https://laravel.com/rust). Apps on the same machine that use [laravel-queue-consumer](https://github.com/jeffersongoncalves/laravel-queue-consumer) (PHP) or [laravel-rust-queue-consumer](https://github.com/jeffersongoncalves/laravel-rust-queue-consumer) send their jobs here over HTTP, and the hub's own workers run each job in its app, so many review environments share one set of workers.
 
 - **Endpoint:** `POST /api/jobs` with `{slug, path, queue, delay, payload}`. Requires HTTPS and the `X-Laravel-Queue-Token` header (constant-time check); answers `202 {"id": ..}`.
