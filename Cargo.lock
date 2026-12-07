@@ -226,12 +226,6 @@ dependencies = [
 
 [[package]]
 name = "base64"
-version = "0.22.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "72b3254f16251a8381aa12e40e3c4d2f0199f8c6508fbecb9d91f575e0fbb8c6"
-
-[[package]]
-name = "base64"
 version = "0.23.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ac07cdecf99051d9a5238b80f35af32cdeba5b336e55d957b318b50137e18da5"
@@ -242,7 +236,7 @@ version = "0.19.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a0cd0bd35a28836d528d2b58ad499bc3c5641d59379421b1be9eeb0c2f2b912a"
 dependencies = [
- "base64 0.23.1",
+ "base64",
  "blowfish",
  "getrandom 0.4.3",
  "subtle",
@@ -1006,7 +1000,7 @@ version = "0.1.21"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ddc03d96684f9226b8a787cdb71488417b53ab5ea8fdb1dac946cb9431cc8bff"
 dependencies = [
- "base64 0.23.1",
+ "base64",
  "bytes",
  "futures-channel",
  "futures-util",
@@ -1440,7 +1434,7 @@ checksum = "b0055cdf3fe891b3b74e60b7c5aad4964dbe264320c6a6bf88e248718f42d33f"
 dependencies = [
  "anyhow",
  "axum",
- "base64 0.23.1",
+ "base64",
  "bcrypt",
  "bytes",
  "clap",
@@ -1526,7 +1520,7 @@ version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c8a953bfcf1395fd5bacf29b51d6a8b2b52d4478843f9f02ac92ffc11c365808"
 dependencies = [
- "base64 0.23.1",
+ "base64",
  "bytes",
  "futures-util",
  "http",
@@ -1582,7 +1576,7 @@ dependencies = [
  "async-stream",
  "axum-core",
  "backtrace",
- "base64 0.23.1",
+ "base64",
  "bcrypt",
  "bigdecimal",
  "bytes",
@@ -1625,7 +1619,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "891d1f329ffaf0adcb9a1a97ec791eb5c4ecdb59a802e1964e52871c26568f37"
 dependencies = [
  "anyhow",
- "base64 0.23.1",
+ "base64",
  "bigdecimal",
  "futures-util",
  "getrandom 0.4.3",
@@ -1711,7 +1705,7 @@ dependencies = [
  "async-stream",
  "axum",
  "backtrace",
- "base64 0.23.1",
+ "base64",
  "bytes",
  "cap-std",
  "cookie",
@@ -1805,7 +1799,7 @@ checksum = "fd8f6afdb475492d69bcb125482a732dbabbf0a485400f1ccc5bebf9ad197904"
 dependencies = [
  "anyhow",
  "axum",
- "base64 0.23.1",
+ "base64",
  "bytes",
  "futures-util",
  "hmac",
@@ -1869,7 +1863,7 @@ dependencies = [
 name = "laravel-rust-queue-worker"
 version = "0.1.0"
 dependencies = [
- "base64 0.22.1",
+ "base64",
  "laravel-rust",
  "serde",
  "serde_json",
@@ -2418,7 +2412,7 @@ version = "0.13.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "16a1cfa75cc186dd73d5818e510e042e40927bccc9c236b061cea97e1eb08029"
 dependencies = [
- "base64 0.23.1",
+ "base64",
  "bytes",
  "futures-core",
  "futures-util",
