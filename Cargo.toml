@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-queue-worker"
+name = "jeffersongoncalves-laravel-rust-queue-worker"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Queue hub for Laravel for Rust: receives jobs from other apps ove
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-queue-worker"
 keywords = ["laravel", "queue", "worker", "hub", "jobs"]
+
+[lib]
+name = "laravel_rust_queue_worker"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }

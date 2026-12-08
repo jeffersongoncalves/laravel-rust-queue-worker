@@ -23,7 +23,7 @@ Rust port of [jeffersongoncalves/laravel-queue-worker](https://github.com/jeffer
 
 ```toml
 [dependencies]
-laravel-rust-queue-worker = "0.1"
+jeffersongoncalves-laravel-rust-queue-worker = "0.1"
 ```
 
 ```rust
